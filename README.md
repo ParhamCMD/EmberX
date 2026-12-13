@@ -1,7 +1,7 @@
 # 🔥 EmberX — Firefighting Robot
 
 <p align="center">
-  <img src="docs/images/emberx-top-view.png" alt="EmberX Robot" width="600">
+  <img src="docs/images/emberx-banner.png" alt="EmberX Robot" width="600">
 </p>
 
 <h3 align="center">🔥 An Autonomous Firefighting Robot 🔥</h3>
