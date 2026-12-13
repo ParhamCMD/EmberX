@@ -47,12 +47,14 @@ The robot uses infrared sensors for line-following behavior and an LDR sensor fo
 Watch EmberX in action!
 
 <p align="center">
-  <a href="docs/videos/emberx-demo.mp4">
+  <a href="https://github.com/ParhamCMD/EmberX/raw/refs/heads/main/docs/videos/emberx-demo.mp4">
     <img src="docs/images/emberx-top-view.png" alt="Watch EmberX Demo" width="500">
   </a>
 </p>
 
-[▶️ Watch the EmberX Demo Video](docs/videos/emberx-demo.mp4)
+<p align="center">
+  🔥 <a href="https://github.com/ParhamCMD/EmberX/raw/refs/heads/main/docs/videos/emberx-demo.mp4"><strong>▶ WATCH EMBERX IN ACTION</strong></a> 🔥
+</p>
 
 ## 💻 Software & Requirements
 
