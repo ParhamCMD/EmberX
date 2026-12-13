@@ -27,7 +27,6 @@ The robot uses infrared sensors for line-following behavior and an LDR sensor fo
 | Robotix InnoBot | Main controller platform |
 | IR Sensor 1 | Front-left line detection |
 | IR Sensor 2 | Front-right line detection |
-| IR Sensor 3 | Additional IR sensor |
 | LDR Sensor | Fire detection |
 | Motor 1 | Left drive motor |
 | Motor 2 | Right drive motor |
