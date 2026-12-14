@@ -82,7 +82,7 @@ EmberX/
 
 ## 👨‍💻 Developer
 
-**Parham Momeni**
+**ParhamCMD**
 
 Designed and developed as a robotics project.
 
