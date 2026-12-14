@@ -16,7 +16,7 @@
 
 ## 🚒 About the Project
 
-**EmberX** is a firefighting robot project built using the **Robotix InnoBot** platform.
+**EmberX** is a firefighting robot project built using the **Arduno** platform.
 
 The robot uses infrared sensors for line-following behavior and an LDR sensor for fire detection. When the detection condition is met, the robot activates its fan motor.
 
@@ -59,9 +59,9 @@ Watch EmberX in action!
 
 - C++
 - Arduino IDE
-- Robotix InnoBot library (`RobotixInnoBot.h`) or arduno Library
+- arduno Library (`arduno.h`)  or Robotix InnoBot library (`RobotixInnoBot.h`) 
 
-**Important:** This project is specifically written for Robotix InnoBot. It is not directly compatible with standard Arduino boards.
+**Important:** If you are using an arduno board change the library
 
 To adapt it to a standard Arduino board, the InnoBot-specific library, object declaration, sensor functions, and motor-control functions must be replaced with code compatible with the target board and hardware.
 
