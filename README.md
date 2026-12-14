@@ -30,7 +30,7 @@ The robot uses infrared sensors for line-following behavior and an LDR sensor fo
 | LDR Sensor | Fire detection |
 | Motor 1 | Left drive motor |
 | Motor 2 | Right drive motor |
-| Motor 3 | Fan motor |
+| Motor 3 | Fan motor for fire |
 
 ## 🧠 Features
 
