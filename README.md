@@ -59,7 +59,7 @@ Watch EmberX in action!
 
 - C++
 - Arduino IDE
-- Robotix InnoBot library (`RobotixInnoBot.h`)
+- Robotix InnoBot library (`RobotixInnoBot.h`) or arduno Library
 
 **Important:** This project is specifically written for Robotix InnoBot. It is not directly compatible with standard Arduino boards.
 
