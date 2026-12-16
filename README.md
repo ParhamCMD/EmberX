@@ -58,7 +58,7 @@ Watch EmberX in action!
 ## 💻 Software & Requirements
 
 - C++
-- Arduino IDE (for compile and upload)
+- Arduino IDE
 - arduno Library (`arduno.h`)  or Robotix InnoBot library (`RobotixInnoBot.h`) 
 
 **Important:** If you are using an arduno board change the library
